@@ -3,12 +3,12 @@
   'use strict';
   var app = document.getElementById('app');
   var OFFERS = [
-    { key: 'zone', label: 'Drainage zone au choix', cents: 5000 },
-    { key: 'corps', label: 'Drainage corps entier', cents: 9000 },
+    { key: 'zone', label: 'Drainage zone au choix', cents: 5500 },
+    { key: 'corps', label: 'Drainage corps entier', cents: 9500 },
   ];
   var ALL_OFFERS = {
-    'corps': 'Drainage corps entier – 90 €', 'zone': 'Drainage zone au choix – 50 €',
-    'cure-corps': 'Cure corps entier (5 séances) – 360 €', 'cure-zone': 'Cure zone au choix (5 séances) – 200 €',
+    'corps': 'Drainage corps entier – 95 €', 'zone': 'Drainage zone au choix – 55 €',
+    'cure-corps': 'Cure corps entier (5 séances) – 380 €', 'cure-zone': 'Cure zone au choix (5 séances) – 220 €',
   };
   var STATUS = { valide: 'Valide', utilisee: 'Utilisée', expiree: 'Expirée', bloquee: 'Bloquée' };
   var PAYMENTS = { 'especes': 'Espèces', 'virement': 'Virement', 'cb-cabinet': 'CB au cabinet', 'offert': 'Offerte' };

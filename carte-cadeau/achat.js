@@ -1,10 +1,10 @@
 // ── Page d'achat : aperçu en direct de la carte + envoi vers le paiement Stripe ──
 (function () {
   var OFFERS = {
-    'corps': { label: 'Drainage lymphatique corps entier', detail: "Séance d'environ 1h", cents: 9000 },
-    'zone': { label: 'Drainage lymphatique zone au choix', detail: "Séance d'environ 40 min", cents: 5000 },
-    'cure-corps': { label: 'Cure drainage corps entier', detail: '5 séances', cents: 36000 },
-    'cure-zone': { label: 'Cure drainage zone au choix', detail: '5 séances', cents: 20000 },
+    'corps': { label: 'Drainage lymphatique corps entier', detail: "Séance d'environ 1h", cents: 9500 },
+    'zone': { label: 'Drainage lymphatique zone au choix', detail: "Séance d'environ 40 min", cents: 5500 },
+    'cure-corps': { label: 'Cure drainage corps entier', detail: '5 séances', cents: 38000 },
+    'cure-zone': { label: 'Cure drainage zone au choix', detail: '5 séances', cents: 22000 },
   };
   var G = window.GiftCard;
   var form = document.getElementById('gc-form');
@@ -33,7 +33,7 @@
     if (offer === 'montant') {
       var e = amountEuros();
       card.kind = 'montant';
-      card.amount_cents = (e >= 20 && e <= 500 ? e : 90) * 100;
+      card.amount_cents = (e >= 20 && e <= 500 ? e : 95) * 100;
     } else {
       card.kind = 'prestation';
       card.label = OFFERS[offer].label; card.detail = OFFERS[offer].detail; card.amount_cents = OFFERS[offer].cents;

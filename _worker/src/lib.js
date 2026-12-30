@@ -4,10 +4,10 @@
 // Les prix font foi ici (le navigateur ne fait qu'afficher) : ne jamais faire
 // confiance à un montant envoyé par le client pour une prestation.
 export const OFFERS = {
-  'corps': { label: 'Drainage lymphatique corps entier', detail: "Séance d'environ 1h", cents: 9000, sessions: 1 },
-  'zone': { label: 'Drainage lymphatique zone au choix', detail: "Séance d'environ 40 min", cents: 5000, sessions: 1 },
-  'cure-zone': { label: 'Cure drainage zone au choix', detail: '5 séances', cents: 20000, sessions: 5 },
-  'cure-corps': { label: 'Cure drainage corps entier', detail: '5 séances', cents: 36000, sessions: 5 },
+  'corps': { label: 'Drainage lymphatique corps entier', detail: "Séance d'environ 1h", cents: 9500, sessions: 1 },
+  'zone': { label: 'Drainage lymphatique zone au choix', detail: "Séance d'environ 40 min", cents: 5500, sessions: 1 },
+  'cure-zone': { label: 'Cure drainage zone au choix', detail: '5 séances', cents: 22000, sessions: 5 },
+  'cure-corps': { label: 'Cure drainage corps entier', detail: '5 séances', cents: 38000, sessions: 5 },
 };
 export const AMOUNT_MIN_CENTS = 2000;
 export const AMOUNT_MAX_CENTS = 50000;
